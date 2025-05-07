@@ -35,3 +35,9 @@ ________________________________
 # Use Case 6 - Custom Profil
 
 Tilbyd folk at lave deres profiler om med billeder, banners, text, farve (?) mm. Det kunne være SWAG nok. Forstår du?
+
+________________________________
+
+#Use Case 7 - Reviews
+
+På elevernes profil kan kunderne skrive et review af hvordan klipningen gik inklusiv rating - helst med fokus på at give dem feedback siden de er elever.
