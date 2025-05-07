@@ -38,6 +38,6 @@ Tilbyd folk at lave deres profiler om med billeder, banners, text, farve (?) mm.
 
 ________________________________
 
-#Use Case 7 - Reviews
+# Use Case 7 - Reviews
 
 På elevernes profil kan kunderne skrive et review af hvordan klipningen gik inklusiv rating - helst med fokus på at give dem feedback siden de er elever.
