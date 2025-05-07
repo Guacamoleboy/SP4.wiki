@@ -1,12 +1,14 @@
-# Use-Case 1
+# Use-Case 1 - Open App
 
-## TEXT HERE
+## Brugeren åbner appen hvorefter de KUN har adgang til enten login, register eller forgot something.
+Det er altså kun brugere som kan benytte sig af appen.
 
 ________________________________
 
-# Use-Case 2
+# Use-Case 2 - Register
 
-## TEXT HERE
+## Der skal være mulighed for Saloner, Elever & Kunder at oprette sig med en prompt. Dvs når nogen opretter en bruger, så skal man
+kunne vælge om man er Elev, Salon eller Kunde.
 
 ________________________________
 
